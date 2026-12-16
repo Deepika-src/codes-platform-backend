@@ -11,10 +11,10 @@ import { getObserveApplicationOptions } from './observe.js';
 async function bootstrap() {
   validateEnvironment();
 
-  const app = await NestFactory.create(
-    AppModule,
-    getObserveApplicationOptions(),
-  );
+  const app = await NestFactory.create(AppModule, {
+    ...getObserveApplicationOptions(),
+    logger: ['error', 'warn'],
+  });
 
   app.enableShutdownHooks();
   app.useGlobalFilters(new HttpExceptionFilter());
@@ -35,6 +35,7 @@ async function bootstrap() {
   }
 
   await app.listen(port, '0.0.0.0');
+  console.log(`server running on port ${port}`);
 }
 
 await bootstrap();

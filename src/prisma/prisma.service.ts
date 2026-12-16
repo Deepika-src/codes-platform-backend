@@ -21,6 +21,7 @@ export class PrismaService
 
   async onModuleInit() {
     await this.$connect();
+    console.log('CONNECTED TO DB');
   }
 
   async onModuleDestroy() {
