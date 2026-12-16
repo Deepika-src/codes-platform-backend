@@ -1,0 +1,118 @@
+# Backend dependencies and generated output
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+.eslintcache
+.stylelintcache
+
+# Tests and coverage
+coverage/
+.nyc_output/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Temporary and runtime files
+.temp/
+.tmp/
+tmp/
+temp/
+pids/
+*.pid
+*.pid.lock
+*.seed
+*.tmp
+*.bak
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# IDE and editor files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+*.iml
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+*.lnk
+
+# Private key files
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated Prisma skill files
+.agents/
+skills-lock.json
+
+# AI editor-specific files
+.claude/
+.cursor/
+.devin/
+.windsurf/
+
+# Old duplicate Prisma client folder
+/generated/
+
+# Old unused Prisma configuration
+/prisma.config.ts
+
+# Local database backups
+# Prisma migrations are kept because they are inside prisma/migrations/.
+/*.sql
+/*.dump
+/*.backup
+/*.bak
+
+# Local archives
+*.zip
+*.tar
+*.tgz
+*.gz
+
+# Temporary database diagnostic and repair scripts
+/backup-orders-check.mjs
+/check-db-connection.mjs
+/check-orders.mjs
+/create-db-backup.mjs
+/repair-orders.mjs
+/verify-orders.mjs
+
+# Old development-plan document
+/README.txt
+
+# Required project files are intentionally not ignored:
+# package.json, package-lock.json, tsconfig*.json, nest-cli.json,
+# prisma7.config.ts, prisma/schema.prisma, prisma/migrations/,
+# src/, scripts/, vitest configs, .env.example, README.md,
+# .prettierrc, .oxlintrc.json, and .gitattributes.
